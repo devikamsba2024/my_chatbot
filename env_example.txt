@@ -1,0 +1,35 @@
+# OpenRouter Configuration
+OPENROUTER_API_KEY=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
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+
+# Default Chat Model Configuration
+DEFAULT_CHAT_MODEL=deepseek/deepseek-chat-v3.1:free
+FALLBACK_CHAT_MODEL=openai/gpt-3.5-turbo
+
+# Retry and Fallback Configuration
+MAX_RETRIES=3
+RETRY_TIMEOUT=30.0
+FAST_FALLBACK_TIMEOUT=10.0
+ENABLE_FALLBACK=True
+
+# Embedding Model Configuration
+# For local sentence-transformers models, set EMBEDDING_TYPE=local
+# For OpenAI/API-based models, set EMBEDDING_TYPE=api
+EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+EMBEDDING_TYPE=local
+EMBEDDING_API_KEY=not_required_for_local
+EMBEDDING_BASE_URL=not_required_for_local
+
+# Alternative API-based embedding configuration:
+# EMBEDDING_MODEL=text-embedding-ada-002
+# EMBEDDING_TYPE=api
+# EMBEDDING_API_KEY=your_embedding_api_key_here
+# EMBEDDING_BASE_URL=https://api.openai.com/v1
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+DEBUG=True
+
+# API Keys for authentication (optional)
+# API_KEY=your_api_key_here
